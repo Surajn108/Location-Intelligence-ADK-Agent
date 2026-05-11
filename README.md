@@ -6,6 +6,8 @@ An AI-powered location intelligence agent built using Google ADK, BigQuery MCP, 
 
 ## Project Overview
 
+[![Google Cloud](https://img.shields.io/badge/Blog-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)](https://cloud.google.com/blog/products/ai-machine-learning/announcing-official-mcp-support-for-google-services)
+[![Codelab](https://img.shields.io/badge/Codelab-58A55d.svg?style=for-the-badge&logo=devbox&logoColor=white)](https://codelabs.developers.google.com/adk-mcp-bigquery-maps#0)
 This project showcases an intelligent bakery expansion assistant that helps identify the best location for launching a premium bakery in Los Angeles.
 
 The agent combines:
@@ -34,6 +36,13 @@ The system can analyze:
 - Sales forecasting
 - Demographic and market intelligence
 - Interactive ADK web interface
+
+---
+### Architecture Diagram
+
+![Architecture Diagram](architecture_diagram.png)
+
+The diagram above illustrates the flow of information in this demo. The Agent, powered by Gemini 3 Pro Preview, orchestrates requests between the user and Google Cloud services. It uses a remote (Google hosted) MCP server to securely access BigQuery for demographic and sales data, and Google Maps APIs for real-world location analysis and validation.
 
 ---
 
